@@ -35,7 +35,7 @@ Designed a departmental enterprise network using Cisco Packet Tracer, implementi
 
 ## Project Files
 - enterprise-vlan-vlsm.pkt – Packet Tracer project.
-- topology.png – Network topology screenshot.
+- VLSM Topology.png – Network topology screenshot.
 
 ## Learning Outcomes
 Gained practical experience in VLSM subnetting, VLAN configuration, trunking, inter-VLAN routing, and basic network troubleshooting.
