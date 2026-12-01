@@ -7,14 +7,14 @@ Electronics and Communication Engineering graduate interested in Computer Networ
 Currently learning Cisco CCNA and developing practical networking skills through Cisco Packet Tracer labs.
 
 Technical Skills
- IPv4 Addressing and Subnetting.
- TCP/IP and OSI Model.
- VLAN Configuration.
- Static Routing.
- Inter-VLAN Routing.
- DNS, DHCP and ARP.
- Basic Network Troubleshooting.
- Cisco Packet Tracer.
+ *IPv4 Addressing and Subnetting.
+ *TCP/IP and OSI Model.
+ *VLAN Configuration.
+ *Static Routing.
+ *Inter-VLAN Routing.
+ *DNS, DHCP and ARP.
+ *Basic Network Troubleshooting.
+ *Cisco Packet Tracer.
  
 My Networking Projects
 
